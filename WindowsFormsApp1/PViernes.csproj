@@ -62,6 +62,18 @@
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="Clases\Ruta.cs" />
+    <Compile Include="Consultas1\frmVENPOS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Consultas1\frmVENPOS.Designer.cs">
+      <DependentUpon>frmVENPOS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Consultas1\frmVENSUC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Consultas1\frmVENSUC.Designer.cs">
+      <DependentUpon>frmVENSUC.cs</DependentUpon>
+    </Compile>
     <Compile Include="Formularios\frmLogin.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -80,8 +92,20 @@
     <Compile Include="Formularios\frmUsuario.Designer.cs">
       <DependentUpon>frmUsuario.cs</DependentUpon>
     </Compile>
+    <Compile Include="Formularios\frmVENUSR.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmVENUSR.Designer.cs">
+      <DependentUpon>frmVENUSR.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Consultas1\frmVENPOS.resx">
+      <DependentUpon>frmVENPOS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Consultas1\frmVENSUC.resx">
+      <DependentUpon>frmVENSUC.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Formularios\frmLogin.resx">
       <DependentUpon>frmLogin.cs</DependentUpon>
     </EmbeddedResource>
@@ -90,6 +114,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Formularios\frmUsuario.resx">
       <DependentUpon>frmUsuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmVENUSR.resx">
+      <DependentUpon>frmVENUSR.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

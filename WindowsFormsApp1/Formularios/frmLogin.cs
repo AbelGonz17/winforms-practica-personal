@@ -63,12 +63,26 @@ namespace WindowsFormsApp1
 
         private void txtUsuario_Leave(object sender, EventArgs e)
         {
-            if(txtUsuario.Text.Trim() != string.Empty)
+            if (txtUsuario.Text.Trim() == string.Empty)
+                return;
+
+            var resultado = Busco.ValidarUsuarioExiste(txtUsuario.Text.Trim());
+
+            if (!resultado.existe)
             {
-                BuscarUsuario(txtUsuario.Text.Trim());
+                MessageBox.Show(resultado.mensaje);
+                txtUsuario.Focus();
+                return;
             }
 
+            if (!resultado.estaActivo)
+            {
+                MessageBox.Show(resultado.mensaje);
+                txtUsuario.Focus();
+                return;
+            }        
         }
+
 
         private void txtPassword_KeyPress(object sender, KeyPressEventArgs e)
         {
@@ -94,52 +108,78 @@ namespace WindowsFormsApp1
         //EVENTOS DE LOS BOTONES
 
         private void btnEntrar_Click(object sender, EventArgs e)
-        
         {
-            if(txtUsuario.Text.Trim() != string.Empty)
+            if (txtUsuario.Text.Trim() == string.Empty)
             {
-                if(txtPassword.Text.Trim() != string.Empty)
-                {
-                    if(txtPassword.Text.Trim() == password)
-                    {
-                        this.Hide();
-                        frmMenu frm = new frmMenu();
-                        frm.ShowDialog();
-
-                        txtUsuario.Text = string.Empty;
-                        txtPassword.Text = string.Empty;
-                        txtUsuario.Focus();
-                        this.Show();
-                    }
-                }
+                MessageBox.Show("Digite el usuario");
+                return;
             }
 
-        }
+            if (txtPassword.Text.Trim() == string.Empty)
+            {
+                MessageBox.Show("Digite la contraseña");
+                return;
+            }
+        
+            var resultado = Busco.ValidarUsuarioExiste(txtUsuario.Text.Trim());
 
-        private void btnSalir_Click(object sender, EventArgs e)
-        {
-            Application.Exit(); // cierra la aplicacion
-        }
+            if (!resultado.existe)
+            {
+                MessageBox.Show(resultado.mensaje);
+                return;
+            }
 
-        //METODOS PERSONALIZADOS
-
-        private void BuscarUsuario(string Usurio)
-        {
-            string query = "SELECT CLAVE , SUCURSAL FROM USUARIO WHERE USERS = @A1";
+            if (!resultado.estaActivo)
+            {
+                MessageBox.Show(resultado.mensaje);
+                return;
+            }
+           
+            string claveReal = "";
 
             using (SqlConnection cxn = new SqlConnection(cnn.db))
             {
                 cxn.Open();
-                SqlCommand cmd = new SqlCommand(query, cxn);
-                cmd.Parameters.AddWithValue("@A1", Usurio);
-                SqlDataReader rdr = cmd.ExecuteReader();
+                string query = "SELECT CLAVE, SUCURSAL FROM USUARIO WHERE USERS = @USUARIO";
 
-                if(rdr.Read())
+                using (SqlCommand cmd = new SqlCommand(query, cxn))
                 {
-                    password = rdr["CLAVE"].ToString();
-                    cnn.miSucursal = rdr["SUCURSAL"].ToString();
+                    cmd.Parameters.AddWithValue("@USUARIO", txtUsuario.Text.Trim());
+
+                    using (SqlDataReader rdr = cmd.ExecuteReader())
+                    {
+                        if (rdr.Read())
+                        {
+                            claveReal = rdr["CLAVE"].ToString();
+                            cnn.miUsuario = txtUsuario.Text.Trim();
+                            cnn.miSucursal = rdr["SUCURSAL"].ToString();
+                        }
+                    }
                 }
             }
+
+            // 🔥 3. Comparamos la contraseña
+            if (txtPassword.Text.Trim() != claveReal)
+            {
+                MessageBox.Show("Contraseña incorrecta");
+                return;
+            }
+
+            // 🔥 4. Entramos al sistema
+            this.Hide();
+            frmMenu frm = new frmMenu();
+            frm.ShowDialog();
+
+            txtUsuario.Text = string.Empty;
+            txtPassword.Text = string.Empty;
+            txtUsuario.Focus();
+            this.Show();
         }
+
+
+        private void btnSalir_Click(object sender, EventArgs e)
+        {
+            Application.Exit(); // cierra la aplicacion
+        }   
     }
 }

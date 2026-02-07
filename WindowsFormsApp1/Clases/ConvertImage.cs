@@ -18,7 +18,7 @@ namespace WindowsFormsApp1
             return Image.FromStream(ms);
         }
 
-        public static byte[] ImageToByArray(Image imageIn)
+        public static byte[] ImageToByteArray(Image imageIn)
         {
             MemoryStream ms = new MemoryStream();
             imageIn.Save(ms,ImageFormat.Jpeg);
