@@ -328,7 +328,7 @@ namespace WindowsFormsApp1
             if (frm.EData == true)
             {
                 lblPosicion.Text = frm.var1;
-               
+                txtPosicion.Text = frm.var2;
             }
 
         }
@@ -342,7 +342,8 @@ namespace WindowsFormsApp1
             if (frm.EData == true)
             {
                 lblSucursal.Text = frm.var1;
-                
+                txtSucursal.Text = frm.var2;
+
             }
 
         }

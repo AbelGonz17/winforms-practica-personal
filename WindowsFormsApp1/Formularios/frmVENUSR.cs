@@ -67,30 +67,34 @@ namespace WindowsFormsApp1
         }
 
         private void BuscarLosUsuario(string _usuario)
-        {             
+        {
             LimpiarGrilla();
-        
+
             using (SqlConnection cxn = new SqlConnection(cnn.db))
             {
                 cxn.Open();
-                string query = @"SELECT USERS,NOMBRE FROM USUARIO 
-                                     WHERE ACTIVO = 1 AND NOMBRE LIKE '%" + _usuario + "%'" ;
 
-                SqlCommand cmd = new SqlCommand(query, cxn);
-                SqlDataReader dr = cmd.ExecuteReader();
+                string query = @"SELECT USERS, NOMBRE 
+                         FROM USUARIO 
+                         WHERE ACTIVO = 1 
+                         AND (USERS LIKE @busca OR NOMBRE LIKE @busca)";
 
-                while (dr.Read())
+                using (SqlCommand cmd = new SqlCommand(query, cxn))
                 {
-                    dgv.Rows.Add();
-                    int xrow = dgv.Rows.Count - 1;
+                    cmd.Parameters.AddWithValue("@busca", "%" + _usuario + "%");
 
-
-                    dgv[0,xrow].Value=  dr["USERS"].ToString();
-                    dgv[1, xrow].Value = dr["NOMBRE"].ToString();                   
+                    using (SqlDataReader dr = cmd.ExecuteReader())
+                    {
+                        while (dr.Read())
+                        {
+                            int xrow = dgv.Rows.Add();
+                            dgv[0, xrow].Value = dr["USERS"].ToString();
+                            dgv[1, xrow].Value = dr["NOMBRE"].ToString();
+                        }
+                    }
                 }
             }
         }
-        
 
         private void btnSelecciona_Click(object sender, EventArgs e)
         {
@@ -134,6 +138,7 @@ namespace WindowsFormsApp1
 
             this.dgv.Columns.Add("A", "USUARIO");
             this.dgv.Columns.Add("B", "NOMBRES Y APELLIDOS");
+      
 
             DataGridViewColumn
             column = dgv.Columns[00]; column.Width = 180;

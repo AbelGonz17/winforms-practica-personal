@@ -93,6 +93,16 @@ namespace WindowsFormsApp1.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Abel_Gonzalez___NET_Core_Developer {
+            get {
+                object obj = ResourceManager.GetObject("Abel Gonzalez_ .NET Core Developer", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap editdelete {
             get {
                 object obj = ResourceManager.GetObject("editdelete", resourceCulture);
@@ -126,6 +136,26 @@ namespace WindowsFormsApp1.Properties {
         internal static System.Drawing.Bitmap filesave {
             get {
                 object obj = ResourceManager.GetObject("filesave", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap login_icon_vector {
+            get {
+                object obj = ResourceManager.GetObject("login-icon-vector", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap pngtree_male_avatar_vector_icon_png_image_691595 {
+            get {
+                object obj = ResourceManager.GetObject("pngtree-male-avatar-vector-icon-png-image_691595", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

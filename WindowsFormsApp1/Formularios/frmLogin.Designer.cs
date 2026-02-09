@@ -32,13 +32,13 @@
             this.lblFecha = new System.Windows.Forms.Label();
             this.lblHora = new System.Windows.Forms.Label();
             this.timer1 = new System.Windows.Forms.Timer(this.components);
-            this.circularPictureBox1 = new CircularPictureBox();
-            this.btnEntrar = new RoundedButton();
-            this.roundedLabel1 = new RoundedLabel();
-            this.txtUsuario = new RoundedTextBox();
-            this.btnSalir = new RoundedButton();
-            this.txtPassword = new RoundedTextBox();
             this.roundedLabel2 = new RoundedLabel();
+            this.txtPassword = new RoundedTextBox();
+            this.btnSalir = new RoundedButton();
+            this.txtUsuario = new RoundedTextBox();
+            this.roundedLabel1 = new RoundedLabel();
+            this.btnEntrar = new RoundedButton();
+            this.circularPictureBox1 = new CircularPictureBox();
             ((System.ComponentModel.ISupportInitialize)(this.circularPictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -66,81 +66,21 @@
             // 
             this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
             // 
-            // circularPictureBox1
+            // roundedLabel2
             // 
-            this.circularPictureBox1.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.circularPictureBox1.Image = global::WindowsFormsApp1.Properties.Resources._3715894;
-            this.circularPictureBox1.Location = new System.Drawing.Point(98, 65);
-            this.circularPictureBox1.Name = "circularPictureBox1";
-            this.circularPictureBox1.Size = new System.Drawing.Size(345, 290);
-            this.circularPictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.circularPictureBox1.TabIndex = 8;
-            this.circularPictureBox1.TabStop = false;
-            // 
-            // btnEntrar
-            // 
-            this.btnEntrar.BackColor = System.Drawing.Color.Coral;
-            this.btnEntrar.BorderRadius = 30;
-            this.btnEntrar.FlatAppearance.BorderSize = 0;
-            this.btnEntrar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnEntrar.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnEntrar.ForeColor = System.Drawing.Color.White;
-            this.btnEntrar.Location = new System.Drawing.Point(84, 602);
-            this.btnEntrar.Name = "btnEntrar";
-            this.btnEntrar.Size = new System.Drawing.Size(166, 84);
-            this.btnEntrar.TabIndex = 9;
-            this.btnEntrar.Text = "Entrar";
-            this.btnEntrar.UseVisualStyleBackColor = false;
-            this.btnEntrar.Click += new System.EventHandler(this.btnEntrar_Click);
-            // 
-            // roundedLabel1
-            // 
-            this.roundedLabel1.BackColor = System.Drawing.Color.IndianRed;
-            this.roundedLabel1.BorderColor = System.Drawing.Color.Gray;
-            this.roundedLabel1.BorderRadius = 15;
-            this.roundedLabel1.BorderSize = 2;
-            this.roundedLabel1.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.roundedLabel1.ForeColor = System.Drawing.Color.White;
-            this.roundedLabel1.Location = new System.Drawing.Point(84, 372);
-            this.roundedLabel1.Multiline = true;
-            this.roundedLabel1.Name = "roundedLabel1";
-            this.roundedLabel1.Size = new System.Drawing.Size(359, 48);
-            this.roundedLabel1.TabIndex = 10;
-            this.roundedLabel1.Text = "Usuario";
-            this.roundedLabel1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // txtUsuario
-            // 
-            this.txtUsuario.BackColor = System.Drawing.Color.White;
-            this.txtUsuario.BorderColor = System.Drawing.Color.Gray;
-            this.txtUsuario.BorderFocusColor = System.Drawing.Color.MediumSlateBlue;
-            this.txtUsuario.BorderRadius = 15;
-            this.txtUsuario.BorderSize = 2;
-            this.txtUsuario.Location = new System.Drawing.Point(84, 426);
-            this.txtUsuario.Name = "txtUsuario";
-            this.txtUsuario.PasswordChar = false;
-            this.txtUsuario.PlaceholderText = "Digite el usuario";
-            this.txtUsuario.Size = new System.Drawing.Size(359, 44);
-            this.txtUsuario.TabIndex = 11;
-            this.txtUsuario.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.txtUsuario.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtUsuario_KeyPress);
-            this.txtUsuario.Leave += new System.EventHandler(this.txtUsuario_Leave);
-            // 
-            // btnSalir
-            // 
-            this.btnSalir.BackColor = System.Drawing.Color.Coral;
-            this.btnSalir.BorderRadius = 30;
-            this.btnSalir.FlatAppearance.BorderSize = 0;
-            this.btnSalir.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnSalir.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnSalir.ForeColor = System.Drawing.Color.White;
-            this.btnSalir.Location = new System.Drawing.Point(277, 602);
-            this.btnSalir.Name = "btnSalir";
-            this.btnSalir.Size = new System.Drawing.Size(166, 84);
-            this.btnSalir.TabIndex = 12;
-            this.btnSalir.Text = "Salir";
-            this.btnSalir.UseVisualStyleBackColor = false;
-            this.btnSalir.Click += new System.EventHandler(this.btnSalir_Click);
+            this.roundedLabel2.BackColor = System.Drawing.Color.LightBlue;
+            this.roundedLabel2.BorderColor = System.Drawing.Color.Gray;
+            this.roundedLabel2.BorderRadius = 15;
+            this.roundedLabel2.BorderSize = 2;
+            this.roundedLabel2.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.roundedLabel2.ForeColor = System.Drawing.Color.White;
+            this.roundedLabel2.Location = new System.Drawing.Point(84, 487);
+            this.roundedLabel2.Multiline = true;
+            this.roundedLabel2.Name = "roundedLabel2";
+            this.roundedLabel2.Size = new System.Drawing.Size(359, 48);
+            this.roundedLabel2.TabIndex = 14;
+            this.roundedLabel2.Text = "Password";
+            this.roundedLabel2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // txtPassword
             // 
@@ -159,21 +99,81 @@
             this.txtPassword.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtPassword_KeyPress);
             this.txtPassword.Leave += new System.EventHandler(this.txtPassword_Leave);
             // 
-            // roundedLabel2
+            // btnSalir
             // 
-            this.roundedLabel2.BackColor = System.Drawing.Color.IndianRed;
-            this.roundedLabel2.BorderColor = System.Drawing.Color.Gray;
-            this.roundedLabel2.BorderRadius = 15;
-            this.roundedLabel2.BorderSize = 2;
-            this.roundedLabel2.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.roundedLabel2.ForeColor = System.Drawing.Color.White;
-            this.roundedLabel2.Location = new System.Drawing.Point(84, 487);
-            this.roundedLabel2.Multiline = true;
-            this.roundedLabel2.Name = "roundedLabel2";
-            this.roundedLabel2.Size = new System.Drawing.Size(359, 48);
-            this.roundedLabel2.TabIndex = 14;
-            this.roundedLabel2.Text = "Password";
-            this.roundedLabel2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.btnSalir.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.btnSalir.BorderRadius = 30;
+            this.btnSalir.FlatAppearance.BorderSize = 0;
+            this.btnSalir.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnSalir.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnSalir.ForeColor = System.Drawing.Color.White;
+            this.btnSalir.Location = new System.Drawing.Point(277, 602);
+            this.btnSalir.Name = "btnSalir";
+            this.btnSalir.Size = new System.Drawing.Size(166, 84);
+            this.btnSalir.TabIndex = 12;
+            this.btnSalir.Text = "Salir";
+            this.btnSalir.UseVisualStyleBackColor = false;
+            this.btnSalir.Click += new System.EventHandler(this.btnSalir_Click);
+            // 
+            // txtUsuario
+            // 
+            this.txtUsuario.BackColor = System.Drawing.Color.White;
+            this.txtUsuario.BorderColor = System.Drawing.Color.Gray;
+            this.txtUsuario.BorderFocusColor = System.Drawing.Color.MediumSlateBlue;
+            this.txtUsuario.BorderRadius = 15;
+            this.txtUsuario.BorderSize = 2;
+            this.txtUsuario.Location = new System.Drawing.Point(84, 426);
+            this.txtUsuario.Name = "txtUsuario";
+            this.txtUsuario.PasswordChar = false;
+            this.txtUsuario.PlaceholderText = "Digite el usuario";
+            this.txtUsuario.Size = new System.Drawing.Size(359, 44);
+            this.txtUsuario.TabIndex = 11;
+            this.txtUsuario.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            this.txtUsuario.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtUsuario_KeyPress);
+            this.txtUsuario.Leave += new System.EventHandler(this.txtUsuario_Leave);
+            // 
+            // roundedLabel1
+            // 
+            this.roundedLabel1.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.roundedLabel1.BorderColor = System.Drawing.Color.Gray;
+            this.roundedLabel1.BorderRadius = 15;
+            this.roundedLabel1.BorderSize = 2;
+            this.roundedLabel1.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.roundedLabel1.ForeColor = System.Drawing.Color.White;
+            this.roundedLabel1.Location = new System.Drawing.Point(84, 372);
+            this.roundedLabel1.Multiline = true;
+            this.roundedLabel1.Name = "roundedLabel1";
+            this.roundedLabel1.Size = new System.Drawing.Size(359, 48);
+            this.roundedLabel1.TabIndex = 10;
+            this.roundedLabel1.Text = "Usuario";
+            this.roundedLabel1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // btnEntrar
+            // 
+            this.btnEntrar.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.btnEntrar.BorderRadius = 30;
+            this.btnEntrar.FlatAppearance.BorderSize = 0;
+            this.btnEntrar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnEntrar.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnEntrar.ForeColor = System.Drawing.Color.White;
+            this.btnEntrar.Location = new System.Drawing.Point(84, 602);
+            this.btnEntrar.Name = "btnEntrar";
+            this.btnEntrar.Size = new System.Drawing.Size(166, 84);
+            this.btnEntrar.TabIndex = 9;
+            this.btnEntrar.Text = "Entrar";
+            this.btnEntrar.UseVisualStyleBackColor = false;
+            this.btnEntrar.Click += new System.EventHandler(this.btnEntrar_Click);
+            // 
+            // circularPictureBox1
+            // 
+            this.circularPictureBox1.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.circularPictureBox1.Image = global::WindowsFormsApp1.Properties.Resources.login_icon_vector;
+            this.circularPictureBox1.Location = new System.Drawing.Point(98, 65);
+            this.circularPictureBox1.Name = "circularPictureBox1";
+            this.circularPictureBox1.Size = new System.Drawing.Size(345, 290);
+            this.circularPictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.circularPictureBox1.TabIndex = 8;
+            this.circularPictureBox1.TabStop = false;
             // 
             // frmLogin
             // 
@@ -190,6 +190,7 @@
             this.Controls.Add(this.lblHora);
             this.Controls.Add(this.lblFecha);
             this.Name = "frmLogin";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "frmLogin";
             this.Load += new System.EventHandler(this.frmLogin_Load);
             this.KeyDown += new System.Windows.Forms.KeyEventHandler(this.frmLogin_KeyDown);

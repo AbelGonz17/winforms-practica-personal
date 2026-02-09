@@ -81,6 +81,7 @@
             this.btnSelecciona.Text = "Selecciona";
             this.btnSelecciona.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btnSelecciona.UseVisualStyleBackColor = true;
+            this.btnSelecciona.Click += new System.EventHandler(this.btnSelecciona_Click);
             // 
             // btnBuscar
             // 
@@ -92,6 +93,9 @@
             this.btnBuscar.Text = "Buscar";
             this.btnBuscar.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btnBuscar.UseVisualStyleBackColor = true;
+            this.btnBuscar.Click += new System.EventHandler(this.btnBuscar_Click);
+            this.btnBuscar.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.btnBuscar_KeyPress);
+            this.btnBuscar.Leave += new System.EventHandler(this.btnBuscar_Leave);
             // 
             // label1
             // 

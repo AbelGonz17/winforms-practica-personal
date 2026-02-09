@@ -41,9 +41,19 @@
             this.cuadreDeCajaToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.salirToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.timer1 = new System.Windows.Forms.Timer(this.components);
-            this.piLogo = new System.Windows.Forms.PictureBox();
             this.label1 = new System.Windows.Forms.Label();
             this.lblUsuario = new System.Windows.Forms.Label();
+            this.configuracionToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.productosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.empleadosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.secuenciasToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.metodosDePagoToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.impuestosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.articulosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.categoriasToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.empleadosToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.turnosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.piLogo = new System.Windows.Forms.PictureBox();
             this.menuStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.piLogo)).BeginInit();
             this.SuspendLayout();
@@ -73,11 +83,13 @@
             this.menuStrip1.GripMargin = new System.Windows.Forms.Padding(2, 2, 0, 2);
             this.menuStrip1.ImageScalingSize = new System.Drawing.Size(24, 24);
             this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.menuToolStripMenuItem});
+            this.menuToolStripMenuItem,
+            this.configuracionToolStripMenuItem,
+            this.productosToolStripMenuItem,
+            this.empleadosToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
-            this.menuStrip1.Padding = new System.Windows.Forms.Padding(6, 2, 0, 2);
-            this.menuStrip1.Size = new System.Drawing.Size(896, 33);
+            this.menuStrip1.Size = new System.Drawing.Size(896, 36);
             this.menuStrip1.TabIndex = 10;
             this.menuStrip1.Text = "menuStrip1";
             // 
@@ -92,7 +104,7 @@
             this.cuadreDeCajaToolStripMenuItem,
             this.salirToolStripMenuItem});
             this.menuToolStripMenuItem.Name = "menuToolStripMenuItem";
-            this.menuToolStripMenuItem.Size = new System.Drawing.Size(137, 29);
+            this.menuToolStripMenuItem.Size = new System.Drawing.Size(137, 30);
             this.menuToolStripMenuItem.Text = "Menu General";
             // 
             // puntoDeVentaToolStripMenuItem
@@ -143,17 +155,6 @@
             // 
             this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
             // 
-            // piLogo
-            // 
-            this.piLogo.Image = global::WindowsFormsApp1.Properties.Resources._3715894;
-            this.piLogo.Location = new System.Drawing.Point(548, 298);
-            this.piLogo.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.piLogo.Name = "piLogo";
-            this.piLogo.Size = new System.Drawing.Size(327, 212);
-            this.piLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.piLogo.TabIndex = 11;
-            this.piLogo.TabStop = false;
-            // 
             // label1
             // 
             this.label1.Location = new System.Drawing.Point(22, 504);
@@ -171,6 +172,87 @@
             this.lblUsuario.TabIndex = 13;
             this.lblUsuario.Text = "Usuario";
             this.lblUsuario.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // configuracionToolStripMenuItem
+            // 
+            this.configuracionToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.secuenciasToolStripMenuItem,
+            this.metodosDePagoToolStripMenuItem,
+            this.impuestosToolStripMenuItem});
+            this.configuracionToolStripMenuItem.Name = "configuracionToolStripMenuItem";
+            this.configuracionToolStripMenuItem.Size = new System.Drawing.Size(139, 30);
+            this.configuracionToolStripMenuItem.Text = "Configuracion";
+            // 
+            // productosToolStripMenuItem
+            // 
+            this.productosToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.articulosToolStripMenuItem,
+            this.categoriasToolStripMenuItem});
+            this.productosToolStripMenuItem.Name = "productosToolStripMenuItem";
+            this.productosToolStripMenuItem.Size = new System.Drawing.Size(109, 30);
+            this.productosToolStripMenuItem.Text = "Productos";
+            // 
+            // empleadosToolStripMenuItem
+            // 
+            this.empleadosToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.empleadosToolStripMenuItem1,
+            this.turnosToolStripMenuItem});
+            this.empleadosToolStripMenuItem.Name = "empleadosToolStripMenuItem";
+            this.empleadosToolStripMenuItem.Size = new System.Drawing.Size(116, 30);
+            this.empleadosToolStripMenuItem.Text = "Empleados";
+            // 
+            // secuenciasToolStripMenuItem
+            // 
+            this.secuenciasToolStripMenuItem.Name = "secuenciasToolStripMenuItem";
+            this.secuenciasToolStripMenuItem.Size = new System.Drawing.Size(264, 34);
+            this.secuenciasToolStripMenuItem.Text = "Secuencias";
+            // 
+            // metodosDePagoToolStripMenuItem
+            // 
+            this.metodosDePagoToolStripMenuItem.Name = "metodosDePagoToolStripMenuItem";
+            this.metodosDePagoToolStripMenuItem.Size = new System.Drawing.Size(264, 34);
+            this.metodosDePagoToolStripMenuItem.Text = "Metodos de Pagos";
+            // 
+            // impuestosToolStripMenuItem
+            // 
+            this.impuestosToolStripMenuItem.Name = "impuestosToolStripMenuItem";
+            this.impuestosToolStripMenuItem.Size = new System.Drawing.Size(264, 34);
+            this.impuestosToolStripMenuItem.Text = "Impuestos";
+            // 
+            // articulosToolStripMenuItem
+            // 
+            this.articulosToolStripMenuItem.Name = "articulosToolStripMenuItem";
+            this.articulosToolStripMenuItem.Size = new System.Drawing.Size(198, 34);
+            this.articulosToolStripMenuItem.Text = "Articulos";
+            // 
+            // categoriasToolStripMenuItem
+            // 
+            this.categoriasToolStripMenuItem.Name = "categoriasToolStripMenuItem";
+            this.categoriasToolStripMenuItem.Size = new System.Drawing.Size(198, 34);
+            this.categoriasToolStripMenuItem.Text = "Categorias";
+            // 
+            // empleadosToolStripMenuItem1
+            // 
+            this.empleadosToolStripMenuItem1.Name = "empleadosToolStripMenuItem1";
+            this.empleadosToolStripMenuItem1.Size = new System.Drawing.Size(202, 34);
+            this.empleadosToolStripMenuItem1.Text = "Empleados";
+            // 
+            // turnosToolStripMenuItem
+            // 
+            this.turnosToolStripMenuItem.Name = "turnosToolStripMenuItem";
+            this.turnosToolStripMenuItem.Size = new System.Drawing.Size(202, 34);
+            this.turnosToolStripMenuItem.Text = "Turnos";
+            // 
+            // piLogo
+            // 
+            this.piLogo.Image = global::WindowsFormsApp1.Properties.Resources.Abel_Gonzalez___NET_Core_Developer;
+            this.piLogo.Location = new System.Drawing.Point(548, 298);
+            this.piLogo.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.piLogo.Name = "piLogo";
+            this.piLogo.Size = new System.Drawing.Size(327, 212);
+            this.piLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.piLogo.TabIndex = 11;
+            this.piLogo.TabStop = false;
             // 
             // frmMenu
             // 
@@ -213,5 +295,15 @@
         private System.Windows.Forms.PictureBox piLogo;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label lblUsuario;
+        private System.Windows.Forms.ToolStripMenuItem configuracionToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem secuenciasToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem metodosDePagoToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem impuestosToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem productosToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem articulosToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem categoriasToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem empleadosToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem empleadosToolStripMenuItem1;
+        private System.Windows.Forms.ToolStripMenuItem turnosToolStripMenuItem;
     }
 }

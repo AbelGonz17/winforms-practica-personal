@@ -8,7 +8,7 @@ namespace WindowsFormsApp1
 {
     public class Ruta
     {
-        public static string imagenDefault = @"C:\Users\theab\OneDrive\Pictures\Saved Pictures\Dragon.jpg";
+        public static string imagenDefault = @"C:\Users\theab\OneDrive\Pictures\Saved Pictures\NoImage.png";
 
     }
 }

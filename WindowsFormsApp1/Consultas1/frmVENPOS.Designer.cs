@@ -59,6 +59,7 @@
             this.btnSalir.Text = "Salir";
             this.btnSalir.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btnSalir.UseVisualStyleBackColor = true;
+            this.btnSalir.Click += new System.EventHandler(this.btnSalir_Click);
             // 
             // btnLimpiar
             // 
@@ -70,6 +71,7 @@
             this.btnLimpiar.Text = "Limpiar";
             this.btnLimpiar.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btnLimpiar.UseVisualStyleBackColor = true;
+            this.btnLimpiar.Click += new System.EventHandler(this.btnLimpiar_Click);
             // 
             // btnSelecciona
             // 
@@ -81,6 +83,7 @@
             this.btnSelecciona.Text = "Selecciona";
             this.btnSelecciona.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btnSelecciona.UseVisualStyleBackColor = true;
+            this.btnSelecciona.Click += new System.EventHandler(this.btnSelecciona_Click);
             // 
             // btnBuscar
             // 
@@ -92,6 +95,9 @@
             this.btnBuscar.Text = "Buscar";
             this.btnBuscar.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btnBuscar.UseVisualStyleBackColor = true;
+            this.btnBuscar.Click += new System.EventHandler(this.btnBuscar_Click);
+            this.btnBuscar.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.btnBuscar_KeyPress);
+            this.btnBuscar.Leave += new System.EventHandler(this.btnBuscar_Leave);
             // 
             // label1
             // 
@@ -128,6 +134,7 @@
             this.Name = "frmVENPOS";
             this.Text = "frmVENPOS";
             this.Load += new System.EventHandler(this.frmVENPOS_Load);
+            this.KeyDown += new System.Windows.Forms.KeyEventHandler(this.frmVENPOS_KeyDown);
             ((System.ComponentModel.ISupportInitialize)(this.dgv)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();

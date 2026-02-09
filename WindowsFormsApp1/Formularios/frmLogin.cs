@@ -140,7 +140,7 @@ namespace WindowsFormsApp1
             using (SqlConnection cxn = new SqlConnection(cnn.db))
             {
                 cxn.Open();
-                string query = "SELECT CLAVE, SUCURSAL FROM USUARIO WHERE USERS = @USUARIO";
+                string query = "SELECT NOMBRE ,CLAVE, SUCURSAL FROM USUARIO WHERE USERS = @USUARIO";
 
                 using (SqlCommand cmd = new SqlCommand(query, cxn))
                 {
@@ -153,6 +153,7 @@ namespace WindowsFormsApp1
                             claveReal = rdr["CLAVE"].ToString();
                             cnn.miUsuario = txtUsuario.Text.Trim();
                             cnn.miSucursal = rdr["SUCURSAL"].ToString();
+                            cnn.miNombre = rdr["NOMBRE"].ToString();   
                         }
                     }
                 }
